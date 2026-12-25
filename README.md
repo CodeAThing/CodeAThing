@@ -28,6 +28,7 @@
     <a href="https://bettadev.com/blog/">blog</a> .
     <a href="https://bettadev.com/games/">games</a> .
     <a href="https://bettadev.com/engagement">services</a> .
-    <a href="https://bettadev.com/contact">contact</a>
+    <a href="https://bettadev.com/contact">contact</a> .
+    <a href="https://bettadev.com/llms.txt">llms.txt</a>
   </samp>
 </p>
